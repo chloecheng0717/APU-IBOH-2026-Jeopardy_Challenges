@@ -1,0 +1,9 @@
+## Question
+A queued ERC-4626 deposit sits behind aflawed virtual-shares mitigation. Become the first depositer, manipulate the vault pricing, and recover a valid settlement before claiming the flag. Open your instance URL to launch; the filtered JSON=RPS endpoint is /rpc on the same host and port.
+
+## Challenge Environment
+This challenge requires launching an instance on the competition platform.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: Hackami
