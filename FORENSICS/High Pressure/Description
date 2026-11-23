@@ -8,7 +8,7 @@ Questions:
 5. At what UTC date/time (YYY-MM-DDTHH:MM:SSZ) did the first unauthorized manual-mode Modbus write occur?
 6. After manual control was enabled, which Modbus write forced the compressor ON outside its automatic control sequence? Answer as FC_COIL_VALUE. (FC = Function Code; COIL = zero-based coil address; VALUE = logical value)
 7. How many seconds elapsed between the Modbus request that forced compressor ON and the first subsequent telemetry record showing the blowout sensor return from Active to Inactive? Round the answer to the nearest whole second and submit only the integer without any units.
-Combine each flag to follow this format: IBOH26(flag1/flag2/flag3/flagX)
+Combine each flag to follow this format: IBOH26{flag1/flag2/flag3/flagX}
 
 ## Credits
 Competition: APU International Battle of Hackers (IBOH) 2026
