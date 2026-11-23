@@ -1,0 +1,10 @@
+## Question
+At 0300 local, sentries at Checkpoint 7 detained an individual carrying a contactless access medium not issued bt this installation. 
+It is assessed to be a cloned infiltration credential. 
+A field reader interrogated the card at the point of seizure and the exchange was recorded.
+
+Recover the clearence token the checkpoint reader actusally committed and report it as the incident identifier.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @eric
