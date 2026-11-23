@@ -1,0 +1,11 @@
+## Question
+An enemy recon unit livestreamed froma forward observation past during last night's storm. 
+Their operator was careful; no coordinates, no map, no overlays.
+Just a soldier standing still, staring at the rain.
+Command needs the exact block the observer was standing on before it will authorise the strike.
+The storm was everything.
+Submit the observer's block coordinates as IBOH26{X,Z} (integers, no spaces), e.g. IBOH26{-123,4567}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @eric

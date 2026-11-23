@@ -1,5 +1,7 @@
 ## Question
-The authorization relay froze during an overnight clearance window. Valuation quotes still pass through, but settlement clearance is locked out. Recover a valid settlement clearance and claim the flag.
+The authorization relay froze during an overnight clearance window. 
+Valuation quotes still pass through, but settlement clearance is locked out. 
+Recover a valid settlement clearance and claim the flag.
 
 ## Challenge Enviroment
 This challenge requires launching an instance on the competition platform.

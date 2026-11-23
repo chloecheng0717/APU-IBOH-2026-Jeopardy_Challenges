@@ -1,6 +1,9 @@
 ## Question
-A private militia funds its operations through an on-chain treasury. Their quartermaster runs the vault, their credit desk lends against it. Empty the credit desk.
-Your instance serves everthing on one port. GET / for your connection details, GET /flag once Setip.isSolved() returns true.
+A private militia funds its operations through an on-chain treasury. 
+Their quartermaster runs the vault, their credit desk lends against it. 
+Empty the credit desk.
+Your instance serves everthing on one port. 
+GET / for your connection details, GET /flag once Setip.isSolved() returns true.
 
 ## Challenge Enviroment
 This challenge requires launching an instance on the competition platform.
