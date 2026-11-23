@@ -1,0 +1,13 @@
+## Question
+Outpost Zulu went dark 72 hours ago. No voice, no data, no beacon. 
+Our listening post is still intercepting traffic from the relay network, but every station broadcasts only static and enemy disinformation.
+Command believes the message is not in what the stations say, but in which channels each one keeps open. 
+Once recovered, it will be read out in standard radio phonetics. 
+Transcribe it.
+• Service: ctf-Lookup.cofastic.com: 5052 (UDP and TCP)
+• Zone: signals.cofastic.com
+Submit the recovered message as the full flag, including the IBOH260 wrapper.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @eric
