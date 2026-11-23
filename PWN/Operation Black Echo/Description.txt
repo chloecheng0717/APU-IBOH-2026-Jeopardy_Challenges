@@ -1,0 +1,8 @@
+## Question
+A captured BLACK ECHO relay accepts sealed field bursts and after-action reports.
+No software survived the operation.
+Interrogate the relay and recover the classified mission GUID.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @x5471
