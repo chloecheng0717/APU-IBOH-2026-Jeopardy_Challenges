@@ -1,0 +1,21 @@
+## Question
+Half of Task Force MUDLARK clicked the link before anyone thought to ask who sent it. 
+The message claimed to come from the J1 Admin Cell, telling all ranks to re-verify for their deployment allowance. 
+J1 swears it was not them. 
+We pulled the original message off a clerk's mailbox.
+
+Your task: 
+Work out where the mail really came from and who runs the mail behind it.
+Somebody is getting the reports. Follow that person's trail until you find what they are paying their people with.
+Attachment: allowance-notice.eml
+
+Note: 
+Everything you need is public. 
+No scanning, brute forcing or contacting anyone. 
+Not everything that looks like a flag is the flag.
+
+Flag format: IBOH26{flag}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @jaydenzy

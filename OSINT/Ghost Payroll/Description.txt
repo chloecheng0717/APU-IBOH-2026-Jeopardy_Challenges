@@ -1,0 +1,20 @@
+## Question
+Dunmore Field Services says its paymaster pays three confractors every fortnight. 
+The books agree. The chain does not, and one payment never arrived at all.
+Your task: Starting from the paymaster's wallet recovered at the end of Allowance Day, follow the money to where it really ends up. 
+The flag is split in two halves along the way. 
+Join them in the order you find them.
+
+Note: 
+Only follow payments going OUT of a wallet. 
+Anything sent in by strangers is noise. 
+You never need to send, sign or pay for anything.
+
+Note: 
+You'll need to solve Allowance Day for this.
+
+Flag format: IBOH26{flag}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @jaydenzy

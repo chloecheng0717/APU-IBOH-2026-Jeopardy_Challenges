@@ -1,0 +1,13 @@
+## Question
+Shadow Mafia, a mysterious underground organization, offers huge payouts to those willing to steal valuable possessions from celebrities.
+Rayyan Hamik recently landed himself in deep trouble after stealing a rare diamond-studded microphone from Katy Perry's house.
+But secrets rarely stay buried. 
+Sometimes, all it takes is knowing who to ask and which name to bring up.
+
+Can you follow his digital footprints, uncover Shadow Mafia's secrets, and piece together Rayyan's past completed assignments?
+
+Flag Format: IBOH26{xxxxxx}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @d7yc

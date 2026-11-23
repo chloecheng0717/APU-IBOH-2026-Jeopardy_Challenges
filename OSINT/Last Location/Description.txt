@@ -1,0 +1,13 @@
+## Question
+Can you follow the remaining clues and pinpoint the coordinates of the meeting point for Rayyan's final assignment?
+
+Flag Format: IBOH26{latitude,longitude}
+
+Example: IBOH26{12.345,123.456}
+
+Note: 
+Do not round the coordinates. Truncate both latitude and longitude to three decimal places.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @d7yc

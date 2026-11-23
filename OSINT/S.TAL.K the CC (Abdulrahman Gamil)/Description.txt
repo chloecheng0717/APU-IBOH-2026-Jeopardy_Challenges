@@ -1,0 +1,12 @@
+## Question
+Answer these questions:
+1. What is Abdulrahman's personal Gmail address?
+2. What is Abdulrahman's X username?
+3. What is Abdulrahman's favourite lunch spot?
+
+Flag Format:
+IBOH26{emailaddress@gmail.com_Username_NAME_OF_THE_SPOT}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @Gamil

@@ -1,0 +1,10 @@
+## Question
+One name keeps popping up: Rayyan Hamik. 
+Investigators believe his social media activity might hold the first clue.
+Can you track down his account and uncover his unique user ID?
+
+Flag Format: IBOH26{user_id}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @d7yc
