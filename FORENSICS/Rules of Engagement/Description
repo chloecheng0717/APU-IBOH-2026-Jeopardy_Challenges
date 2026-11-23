@@ -1,0 +1,24 @@
+## Question
+A routine penetration test against ACME Retail took an unexpected turn when unauthorized activity was detected on its production infrastructure.
+The legitimate oentester claims to have stopped testing, but the evidence says otherwise.
+Use the provided files to answer these questions:
+1. Which production edge IP Address did the pentester contact that was out-of-scope?
+2. During the out-of-scope assessment, the pentested submitted a proof of-concept request that resulted in an additional operating-system command being executed on PROD-WEB01.
+   Under which Linux user account was the injected command executed? 
+   Submit the username only.
+3. How many distinct diagnostics requests after the stop acknowledgement were falsely attributed to the pentester?
+   Submit the integer only.
+4. Following the suspicious diagnostics activity, a python utility was executed on PROD-WEB01. 
+   What is the exact absolute path of the executable invoked by the sample() function?
+5. During the incident, two outbound data transfers were attempted from PROD-WEB01. 
+   What is SHA-256 hash of the sechive associated with the rejected transfer?
+   Submit the complete 64-character hecadecimal hash.
+6. A ransomaware srtifact was staged on the filesystem.
+What was the process ID(PID) of the process the executed the staging operation?
+Submit the PID only.
+
+Combine each flag to follow this format: IBOH26{flag1_flag2_flag3_flagX}
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @attain938
