@@ -1,0 +1,13 @@
+## Question
+A decommissioned extraction broker has been reactivated under emergency protocols. 
+Its hordened guest environment was designed to be impenetroble - but something was overlooked. 
+Brek out, recover whot was never meant to be seen, and prove you were there.
+
+Hint: PROOF BL-{sid}-{nonce}-{mac}; keyed 64-bit MAC
+
+## Challenge Environment
+This challenge requires launching an instance on the competition platform.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @pai_224
