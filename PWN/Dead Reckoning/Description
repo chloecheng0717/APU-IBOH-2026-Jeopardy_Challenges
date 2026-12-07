@@ -1,0 +1,11 @@
+## Question
+A recovered Meridian field terminal keeps a 16-point route log and builds outgoing reports from map coordinates. 
+The map has two marked points that do not behave like the rest. 
+Its route data should be routine. It is not.
+
+## Challenge Environment
+This challenge requires launching an instance on the competition platform.
+
+## Credits
+Competition: APU International Battle of Hackers (IBOH) 2026
+Challenge Author: @rxyru
