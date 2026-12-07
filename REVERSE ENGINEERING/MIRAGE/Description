@@ -1,15 +1,10 @@
 ## Question
-Behold, my best effort ot converting a Ndoy TeamViewer finding of mine into Linux.
-Connect to your spawned instonce using SSH:
-
-ssh -p <INSTANCE_PORT> Hybread@<INSTANCE_HOST>
-
-Password: HybreadIsNoob
-P.S. vim is installed in the box ;)
-
-## Challenge Environment
-This challenge requires launching an instance on the competition platform.
+The flag is right there. 
+It always will be.
+Out on the salt flat, a flag hangs over the northern horizon. 
+Walk toward it as long as you like; it never gets any closer.
+Three old observatories stand in the haze. Their doors are sealed and their walls are too high to climb.
 
 ## Credits
 Competition: APU International Battle of Hackers (IBOH) 2026
-Challenge Author: @Hybread
+Challenge Author: @Chobi
